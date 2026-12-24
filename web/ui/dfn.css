@@ -1,0 +1,32 @@
+/* 精简版 dfn 面板基础样式 */
+.dfn-panel {
+  position: absolute;
+  z-index: 50;
+  max-width: 320px;
+  padding: 8px 10px;
+  border: 1px solid #e4e4e7;
+  border-radius: 8px;
+  background: #fff;
+  color: #18181b;
+  font-size: 13px;
+  line-height: 1.5;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.dfn-panel p {
+  margin: 0 0 4px;
+}
+
+.dfn-panel ul {
+  margin: 4px 0 0;
+  padding-left: 16px;
+}
+
+.dfn-panel a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.dfn-panel a:hover {
+  text-decoration: underline;
+}
