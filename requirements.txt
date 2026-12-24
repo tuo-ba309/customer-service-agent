@@ -1,0 +1,21 @@
+# 第 1~3 阶段：agent + RAG + 记忆
+python-dotenv
+langchain>=1.0,<2.0
+langchain-openai>=1.0
+langgraph-checkpoint-sqlite
+langchain-text-splitters
+langchain-chroma
+
+# RAG：中文向量/重排模型（ModelScope 下载 + SentenceTransformer / CrossEncoder 编码）
+modelscope
+sentence-transformers
+torch
+chromadb
+
+# 第 4 阶段：接口
+fastapi
+uvicorn[standard]
+
+# 第 7 阶段：评测
+pytest
+httpx  # FastAPI TestClient 底层依赖（接口测试）
